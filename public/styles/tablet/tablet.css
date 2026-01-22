@@ -1,0 +1,108 @@
+.content video::-webkit-media-controls {
+  display: none;
+}
+
+.content .item video {
+  /* border: 2px solid red;
+  border-radius: 1rem; */
+}
+
+.content {
+  border-radius: 2px;
+  position: relative;
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  flex-direction: column;
+  border: 4px solid #c50023;
+
+  gap: 0.5rem;
+  background-color: white;
+}
+
+.content img {
+  width: 550px;
+
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  
+ 
+
+}
+
+.item .key {
+  position: relative;
+  left:20px;
+  scale: 1.7;
+}
+
+.item .key button:enabled:hover {
+  cursor: pointer;
+  background-color:#c5002462;
+  opacity: 30;
+}
+
+.item .key button {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  /* opacity: 0; */
+}
+
+.item .key button:disabled {
+  cursor: not-allowed;
+}
+
+.item .key .close {
+  left: 22px;
+  top: 38px;
+}
+
+.item .key .close.active {
+  background-color: #c5002462;
+  opacity: 30;
+}
+
+.item .key .open {
+  left: 52px;
+  top: 38px;
+}
+
+.item .key .open.active {
+  background-color: #c5002462;
+  opacity: 30;
+}
+
+.item img {
+  width: 100px;
+}
+
+.video-btns {
+  align-self: baseline;
+  margin-left: 5px;
+  margin-bottom: 5px;
+}
+
+.video-btns button {
+  padding: 0.5rem;
+  border: none;
+  color: rgba(220, 20, 60, 0.8);
+  font-weight: bold;
+  border: solid 1px rgb(61, 71, 76, 0.14);
+  border-radius: 2px;
+  background-color: #c50023;
+}
+
+.video-btns button:hover {
+  background-color: crimson;
+  color: white;
+  cursor: pointer;
+}

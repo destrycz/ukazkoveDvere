@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../styles/tablet/tablet.css">
+  <link rel="stylesheet" href="../../styles/styles.css">
+  <title>Tablet</title>
+</head>
+
+<body>
+  <div class="navbar">
+    <img
+      style="width: 100px; align-self: first baseline; position: absolute; left: 0; align-self: center; margin-left: 10px;"
+      src="../../assets/img/brose_logo.svg"> 
+    <p class="active" onclick="location.href='/tablet'">
+      <img class="icon" src="../../assets/icons/tablet.svg">
+      Zámek
+    </p>
+    <!--p onclick="location.href='/signals'">
+      <img class="icon" src="../../assets/icons/signal.svg">
+      Vstupy
+    </p>-->
+    <p onclick="location.href='/settings'">
+      <img class="icon" src="../../assets/icons/settings.svg">
+      Nastavení
+    </p>
+  </div>
+  <div class="content">
+    <!--<img src="./assets/img/SIEMENS_Logo.PNG">-->
+    <div class="item">
+      <div class="key">
+        <button id="open" class="open" ></button>
+        <button id="close" class="close" ></button>
+        <img src="./assets/img/key.png" oncontextmenu="return false;">
+      </div>
+      <video currentTime=1.0 id="video-1" id="video" class="video_pc" width="1280" height="720" oncontextmenu="return false;">
+        <source src="./assets/video/vid.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+      
+    </div>
+    
+  </div>
+  <p id="status">Stav zámku</p>
+  <script  src="/socket.io/socket.io.js"></script>
+  <script  src="../../scripts/tablet/main.js"></script>
+  <script> src="../../scripts/settings/settings.js "</script>
+</body>
+
+</html>
+

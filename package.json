@@ -1,0 +1,23 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "dv",
+  "license": "ISC",
+  "dependencies": {
+    "childprocess": "^2.0.2",
+    "cloudinary-video-player": "^2.0.2",
+    "express": "^4.19.2",
+    "napi-snap7": "^1.2.3",
+    "node-snap7": "^1.0.6",
+    "nodemon": "^3.1.0",
+    "pi-temperature": "^3.0.0",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5"
+  }
+}

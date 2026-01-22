@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../styles/signals/signals.css">
+  <link rel="stylesheet" href="../../styles/styles.css">
+  <title>Signals</title>
+</head>
+
+<body>
+  <div class="navbar">
+    <img
+      style="width: 100px; align-self: first baseline; position: absolute; left: 0; align-self: center; margin-left: 10px;"
+      src="../../assets/img/brose_logo.svg"> 
+      <p onclick="location.href='/tablet'">
+        <img src="../../assets/icons/tablet.svg">
+        Zámek
+      </p>
+      <p onclick="location.href='/signals'" class="active" >
+        <img src="../../assets/icons/signal.svg">
+        Vstupy
+      </p>
+      <p onclick="location.href='/settings'" >
+          <img src="../../assets/icons/settings.svg" style="stroke: beige;">
+          Nastavení
+        </p>
+    </div>
+
+  </div>
+
+  <div class="content">
+    
+    <div class="row">
+      <div class="col">
+        <div class="item">
+          <div class="green led" id="sAjar">
+          </div>
+          <p>
+            AJAR
+          </p>
+        </div>
+        <div class="item">
+          <div class="green led" id="sCinching">
+          </div>
+          <p>
+            Cinching
+          </p>
+        </div>
+        <div class="item" id=" sCL">
+          <div class="red led">
+          </div>
+          <p>
+            Central Lock
+          </p>
+        </div>
+        <div class="item" id=" sDL">
+          <div class="green led">
+          </div>
+          <p>
+            Double Lock
+          </p>
+        </div>
+        <div class="item">
+          <div class="green led" id=" sClaw">
+          </div>
+          <p>
+            CLAW
+          </p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="item">
+          <div class="green led" id="sOs">
+          </div>
+          <p>
+            O/S
+          </p>
+        </div>
+        <div class="item">
+
+          <div class="green led" id="sPawl">
+
+          </div>
+          <p>
+            PAWL
+          </p>
+        </div>
+        <div class="item">
+          <div class="red led" id="sSca">
+
+          </div>
+          <p>
+            SCA
+          </p>
+        </div>
+        <div class="item">
+          <div class="green led" id="sHandleButton">
+
+          </div>
+          <p>
+            Handle Button Pressed
+          </p>
+        </div>
+        <div class="item">
+          <div class="green led" id = "sHandleSwitch">
+
+          </div>
+          <p>
+            Handle Pulled
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+
+</html>
+<script src="/socket.io/socket.io.js"></script>
+<script src="../../scripts/signals/signals.js"></script>
+<script>
+ // const snap = require('/home/brose/latchFinal/app/server/controllers/snap.js');
+  
+
+  
+
+  // setTimeout(()=>{
+  //   inputs([1,0,0,1,1,0,1,1,0,1],'item');
+  // },5000);
+  
+
+//   function inputs(arrInputs,elemClass){
+//     console.log("settings inputs");
+//     items = document.getElementsByClassName(`${elemClass}`);
+//     num = document.getElementsByClassName(`${elemClass}`).length;
+//     console.log(num);
+//     for (let i = 0; i < num; i++) {
+//         item = items[i].childNodes[1];
+        
+//         if (arrInputs[i]) {
+//             item.className = item.className.replace("green led","red led");
+            
+//         }else {
+//             item.className = item.className.replace("red led","green led");
+//         }
+//       }
+// }
+  </script>

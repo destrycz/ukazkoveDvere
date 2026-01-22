@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="../../styles/styles.css">
+  <link rel="stylesheet" href="../../styles/settings/settings.css">
+  <title>Signals</title>
+</head>
+
+<body>
+  <div class="navbar">
+    <img
+      style="width: 100px; align-self: first baseline; position: absolute; left: 0; align-self: center; margin-left: 10px;"
+      src="../../assets/img/brose_logo.svg">
+    <p onclick="location.href='/tablet'">
+      <img src="../../assets/icons/tablet.svg">
+      Zámek
+    </p>
+    <!--p onclick="location.href='/signals'">
+      <img src="../../assets/icons/signal.svg">
+      Vstupy
+    </p-->
+    <p onclick="location.href='/settings'" class="active">
+      <img src="../../assets/icons/settings.svg" style="stroke: beige;">
+      Nastavení
+    </p>
+  </div>
+
+  <div class="content">
+    <div class="settings-btn">
+      <div class="item">
+        <p>
+          Funkce SCA povolena
+        </p>
+        <input type="checkbox" id="SCA" class="checkbox" />
+        <label for="SCA" class="switch"></label>
+
+      </div>
+      <p></p>
+      <div class="item">
+        <p>
+         Funkce eR povolena
+        </p>
+        <input type="checkbox" id="er" class="checkbox" />
+        <label for="er" class="switch"></label>
+
+      </div>
+      <p></p>
+      <div class="item">
+        <p>
+         Senzor přítomnosti povolen
+        </p>
+        <input type="checkbox" id="presenceSensor" class="checkbox" />
+        <label for="presenceSensor" class="switch"></label>
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
+<script src="/socket.io/socket.io.js"></script>
+<script src="../../scripts/settings/settings.js"></script>
